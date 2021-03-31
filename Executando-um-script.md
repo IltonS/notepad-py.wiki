@@ -1,1 +1,0 @@
-# Executando um script
