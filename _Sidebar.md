@@ -1,4 +1,4 @@
 * [Home](Home)
 * Executando scripts
   * [Pré requisitos para executar um script](Pré-requisitos-para-executar-um-script)
-  * Exec
+  * [Executando um script](Executando-um-script)
