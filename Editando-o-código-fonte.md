@@ -1,0 +1,5 @@
+* [Encontrando uma palavra ou caractere específico](Encontrando-uma-palavra-ou-caractere-específico)
+* [Encontrando e substituindo uma palavra ou caractere específico](Encontrando-e-substituindo-uma-palavra-ou-caractere-específico)
+* [Recortando, copiando, colando e desfazendo ações no editor](Recortando,-copiando,-colando-e-desfazendo-ações-no-editor)
+* [Ajustando a quebra de linha](Ajustando-a-quebra-de-linha)
+* [Alternando o tema do editor](Alternando-o-tema-do-editor)
