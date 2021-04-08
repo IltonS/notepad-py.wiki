@@ -1,0 +1,1 @@
+* Utilize a opção no menu **Editar** > **Quebra automática de linha** para que todo o conteúdo de uma linha fique visível dentro da janela do Notepad Py.
